@@ -1,0 +1,1321 @@
+	
+POS	Player	Runs	Mat	Inns	NO	HS	Avg	BF	SR	100	50	4s	6s
+1	
+
+Sai Sudharsan
+GT
+759	15	15	1	108*	54.21	486	156.17	1	6	88	21
+2	
+
+Surya Kumar Yadav
+MI
+717	16	16	5	73*	65.18	427	167.91	0	5	69	38
+3	
+
+Virat Kohli
+RCB
+657	15	15	3	73*	54.75	454	144.71	0	8	66	19
+4	
+
+Shubman Gill
+GT
+650	15	15	2	93*	50.00	417	155.87	0	6	62	24
+5	
+
+Mitchell Marsh
+LSG
+627	13	13	0	117	48.23	383	163.70	1	6	56	37
+6	
+
+Shreyas Iyer
+PBKS
+604	17	17	5	97*	50.33	345	175.07	0	6	43	39
+7	
+
+Yashasvi Jaiswal
+RR
+559	14	14	1	75	43.00	350	159.71	0	6	60	28
+8	
+
+Prabhsimran Singh
+PBKS
+549	17	17	0	91	32.29	342	160.52	0	4	56	30
+9	
+
+K L Rahul
+DC
+539	13	13	3	112*	53.90	360	149.72	1	3	52	21
+10	
+
+Jos Buttler
+GT
+538	14	13	4	97*	59.78	330	163.03	0	5	52	24
+11	
+
+Nicholas Pooran
+LSG
+524	14	14	2	87*	43.67	267	196.25	0	5	45	40
+12	
+
+Heinrich Klaasen
+SRH
+487	13	13	2	105*	44.27	282	172.69	1	1	42	25
+13	
+
+Priyansh Arya
+PBKS
+475	17	17	0	103	27.94	265	179.24	1	2	55	25
+14	
+
+Aiden Markram
+LSG
+445	13	13	0	66	34.23	299	148.82	0	5	38	22
+15	
+
+Abhishek Sharma
+SRH
+439	14	13	0	141	33.77	227	193.39	1	2	46	28
+16	
+
+Rohit Sharma
+MI
+418	15	15	1	81	29.86	280	149.28	0	4	41	22
+17	
+
+Phil Salt
+RCB
+403	13	13	1	65	33.58	229	175.98	0	4	48	22
+18	
+
+Riyan Parag
+RR
+393	14	14	2	95	32.75	236	166.52	0	1	27	27
+19	
+
+Ajinkya Rahane
+KKR
+390	13	12	1	61	35.45	264	147.72	0	3	36	20
+20	
+
+Ryan Rickelton
+MI
+388	14	14	1	62*	29.85	257	150.97	0	3	47	17
+21	
+
+Travis Head
+SRH
+374	13	12	0	76	31.17	230	162.60	0	3	50	15
+22	
+
+Nehal Wadhera
+PBKS
+369	16	15	3	70	30.75	253	145.84	0	2	28	21
+23	
+
+Shivam Dube
+CSK
+357	14	14	3	50	32.45	270	132.22	0	1	22	21
+24	
+
+Ishan Kishan
+SRH
+354	14	13	3	106*	35.40	232	152.58	1	1	33	15
+25	
+
+Shashank Singh
+PBKS
+350	17	14	7	61*	50.00	228	153.50	0	3	23	18
+26	
+
+N Tilak Varma
+MI
+343	16	13	2	59	31.18	248	138.30	0	2	23	16
+27	
+
+Dhruv Jurel
+RR
+333	14	13	4	70	37.00	213	156.33	0	2	22	22
+28	
+
+Ayush Badoni
+LSG
+329	14	11	1	74	32.90	222	148.19	0	2	27	14
+29	
+
+Rajat Patidar
+RCB
+312	15	14	1	64	24.00	217	143.77	0	2	25	14
+30	
+
+Abishek Porel
+DC
+301	13	13	1	51	25.08	205	146.82	0	1	28	12
+31	
+
+Ravindra Jadeja
+CSK
+301	14	14	5	77*	33.44	222	135.58	0	2	25	10
+32	
+
+Tristan Stubbs
+DC
+300	14	13	7	41*	50.00	199	150.75	0	0	25	11
+33	
+
+Angkrish Raghuvanshi
+KKR
+300	12	11	2	50	33.33	215	139.53	0	1	30	8
+34	
+
+Sherfane Rutherford
+GT
+291	13	11	2	46	32.33	185	157.29	0	0	22	18
+35	
+
+Sanju Samson
+RR
+285	9	9	1	66	35.63	203	140.39	0	1	27	13
+36	
+
+Josh Inglis
+PBKS
+278	11	11	2	73	30.89	171	162.57	0	1	26	16
+37	
+
+Rishabh Pant
+LSG
+269	14	13	2	118*	24.45	202	133.16	1	1	23	16
+38	
+
+Axar Patel
+DC
+263	12	11	1	43	26.30	167	157.48	0	0	23	15
+39	
+
+Jitesh Sharma
+RCB
+261	15	11	4	85*	37.29	148	176.35	0	1	24	17
+40	
+
+Vaibhav Suryavanshi
+RR
+252	7	7	0	101	36.00	122	206.55	1	1	18	24
+41	
+
+Naman Dhir
+MI
+252	16	12	4	46	31.50	138	182.60	0	0	24	13
+42	
+
+Devdutt Padikkal
+RCB
+247	10	10	1	61	27.44	164	150.60	0	2	21	14
+43	
+
+Sunil Narine
+KKR
+246	12	12	1	44	22.36	144	170.83	0	0	25	19
+44	
+
+Ayush Mhatre
+CSK
+240	7	7	0	94	34.29	127	188.97	0	1	31	11
+45	
+
+Shimron Hetmyer
+RR
+239	14	13	2	52	21.73	164	145.73	0	1	17	11
+46	
+
+Aniket Verma
+SRH
+236	14	12	3	74	26.22	142	166.19	0	1	12	20
+47	
+
+Will Jacks
+MI
+233	13	11	1	53	23.30	172	135.46	0	1	22	11
+48	
+
+Dewald Brevis
+CSK
+225	6	6	0	57	37.50	125	180.00	0	2	13	17
+49	
+
+Hardik Pandya
+MI
+224	15	12	3	48*	24.89	137	163.50	0	0	18	12
+50	
+
+Nitish Rana
+RR
+217	11	11	1	81	21.70	134	161.94	0	2	27	9
+51	
+
+Rinku Singh
+KKR
+206	13	11	4	38*	29.43	134	153.73	0	0	20	10
+52	
+
+Ashutosh Sharma
+DC
+204	13	9	2	66*	29.14	127	160.62	0	1	14	13
+53	
+
+Faf Du Plessis
+DC
+202	9	9	0	62	22.44	163	123.92	0	2	18	8
+54	
+
+Karun Nair
+DC
+198	8	8	0	89	24.75	115	172.17	0	1	24	10
+55	
+
+MS Dhoni
+CSK
+196	14	13	5	30*	24.50	145	135.17	0	0	12	12
+56	
+
+Rachin Ravindra
+CSK
+191	8	8	1	65*	27.29	149	128.18	0	1	18	4
+57	
+
+Tim David
+RCB
+187	12	9	6	50*	62.33	101	185.14	0	1	16	14
+58	
+
+Nitish Kumar Reddy
+SRH
+182	13	11	3	32	22.75	153	118.95	0	0	16	4
+59	
+
+Shahrukh Khan
+GT
+179	15	11	5	57	29.83	100	179.00	0	1	11	13
+60	
+
+Andre Russell
+KKR
+167	13	10	1	57*	18.56	102	163.72	0	1	16	14
+61	
+
+Abdul Samad
+LSG
+164	13	12	4	45	20.50	93	176.34	0	0	8	14
+62	
+
+Marcus Stoinis
+PBKS
+160	13	11	5	44*	26.67	86	186.04	0	0	8	15
+63	
+
+Devon Conway
+CSK
+156	6	6	0	69	26.00	119	131.09	0	2	17	4
+64	
+
+David Miller
+LSG
+153	11	11	6	27*	30.60	120	127.50	0	0	13	4
+65	
+
+Quinton De Kock
+KKR
+152	8	8	1	97*	21.71	117	129.91	0	1	9	11
+66	
+
+Vipraj Nigam
+DC
+142	14	8	1	39	20.29	79	179.74	0	0	15	8
+67	
+
+Venkatesh Iyer
+KKR
+142	11	7	0	60	20.29	102	139.21	0	1	15	4
+68	
+
+Washington Sundar
+GT
+133	6	5	0	49	26.60	80	166.25	0	0	10	7
+69	
+
+Ruturaj Gaikwad
+CSK
+122	5	5	0	63	24.40	81	150.61	0	2	14	4
+70	
+
+Sameer Rizvi
+DC
+121	5	4	1	58*	40.33	79	153.16	0	1	11	7
+71	
+
+Vijay Shankar
+CSK
+118	6	5	2	69*	39.33	91	129.67	0	1	8	3
+72	
+
+Sam Curran
+CSK
+114	5	5	0	88	22.80	84	135.71	0	1	11	4
+73	
+
+Liam Livingstone
+RCB
+112	10	8	1	54	16.00	84	133.33	0	1	4	9
+74	
+
+Krunal Pandya
+RCB
+109	15	7	1	73*	18.17	86	126.74	0	1	9	4
+75	
+
+Shubham Dubey
+RR
+106	9	8	4	34*	26.50	66	160.60	0	0	6	8
+76	
+
+Rahul Tewatia
+GT
+99	15	12	4	24*	12.38	59	167.79	0	0	6	7
+77	
+
+Pat Cummins
+SRH
+97	14	9	5	22*	24.25	58	167.24	0	0	6	7
+78	
+
+Mayank Agarwal
+RCB
+95	4	4	1	41*	31.67	64	148.43	0	0	10	2
+79	
+
+Manish Pandey
+KKR
+92	3	3	1	37	46.00	65	141.53	0	0	5	5
+80	
+
+Kamindu Mendis
+SRH
+92	5	5	2	32*	30.67	69	133.33	0	0	7	2
+81	
+
+Jonny Bairstow
+MI
+85	2	2	0	47	42.50	46	184.78	0	0	7	5
+82	
+
+Marco Jansen
+PBKS
+75	14	8	4	34*	18.75	63	119.04	0	0	3	4
+83	
+
+Rahmanullah Gurbaz
+KKR
+74	5	5	1	35	18.50	53	139.62	0	0	10	3
+84	
+
+Shaik Rasheed
+CSK
+71	5	5	0	27	14.20	63	112.69	0	0	9	2
+85	
+
+Romario Shepherd
+RCB
+70	8	3	1	53*	35.00	24	291.66	0	1	5	7
+86	
+
+Urvil Patel
+CSK
+68	3	3	0	37	22.67	32	212.50	0	0	5	6
+87	
+
+Jacob Bethell
+RCB
+67	2	2	0	55	33.50	39	171.79	0	1	9	3
+88	
+
+Jofra Archer
+RR
+63	12	7	1	30	10.50	50	126.00	0	0	3	4
+89	
+
+Abhinav Manohar
+SRH
+61	8	5	0	43	12.20	61	100.00	0	0	2	4
+90	
+
+Azmatullah Omarzai
+PBKS
+57	9	5	1	21*	14.25	41	139.02	0	0	6	3
+91	
+
+Harshit Rana
+KKR
+57	13	7	3	34	14.25	53	107.54	0	0	5	3
+92	
+
+Jake Fraser - McGurk
+DC
+55	6	6	0	38	9.17	52	105.76	0	0	7	2
+93	
+
+Rahul Tripathi
+CSK
+55	5	5	0	23	11.00	57	96.49	0	0	6	1
+94	
+
+Glenn Maxwell
+PBKS
+48	7	6	0	30	8.00	49	97.95	0	0	5	1
+95	
+
+Corbin Bosch
+MI
+47	2	2	0	27	23.50	32	146.87	0	0	3	3
+96	
+
+Ramandeep Singh
+KKR
+47	11	7	2	22	9.40	35	134.28	0	0	1	4
+97	
+
+Rashid Khan
+GT
+40	15	8	3	12	8.00	28	142.85	0	0	2	3
+98	
+
+Mitchell Santner
+MI
+40	13	8	6	18*	20.00	33	121.21	0	0	2	3
+99	
+
+Deepak Chahar
+MI
+37	14	4	3	28*	37.00	25	148.00	0	0	3	2
+100	
+
+Ravichandran Ashwin
+CSK
+33	9	4	0	13	8.25	30	110.00	0	0	3	1
+101	
+
+Deepak Hooda
+CSK
+31	7	5	0	22	6.20	41	75.60	0	0	2	1
+102	
+
+Mohd Arshad Khan
+GT
+23	9	5	3	20	11.50	19	121.05	0	0	0	3
+103	
+
+Sediqullah Atal
+DC
+22	1	1	0	22	22.00	16	137.50	0	0	0	2
+104	
+
+Avesh Khan
+LSG
+21	13	4	3	19*	21.00	12	175.00	0	0	3	1
+105	
+
+Harshal Patel
+SRH
+21	13	4	2	12*	10.50	26	80.76	0	0	0	0
+106	
+
+Kusal Mendis
+GT
+20	1	1	0	20	20.00	10	200.00	0	0	1	2
+107	
+
+Shardul Thakur
+LSG
+18	10	5	2	6	6.00	12	150.00	0	0	3	0
+108	
+
+Kuldeep Yadav
+DC
+18	14	5	2	7	6.00	16	112.50	0	0	2	0
+109	
+
+Gerald Coetzee
+GT
+17	4	2	0	12	8.50	11	154.54	0	0	2	1
+110	
+
+Jamie Overton
+CSK
+15	3	2	2	11*	-	7	214.28	0	0	1	1
+111	
+
+Anshul Kamboj
+CSK
+14	8	5	3	5*	7.00	12	116.66	0	0	2	0
+112	
+
+Matthew Breetzke
+LSG
+14	1	1	0	14	14.00	12	116.66	0	0	1	1
+113	
+
+Bhuvneshwar Kumar
+RCB
+14	14	6	3	8	4.67	25	56.00	0	0	1	0
+114	
+
+Atharva Taide
+SRH
+13	1	1	0	13	13.00	9	144.44	0	0	3	0
+115	
+
+Ravi Bishnoi
+LSG
+13	11	3	1	13	6.50	16	81.25	0	0	0	2
+116	
+
+Harpreet Brar
+PBKS
+11	8	2	1	7*	11.00	13	84.61	0	0	0	1
+117	
+
+Xavier Bartlett
+PBKS
+11	4	1	0	11	11.00	15	73.33	0	0	1	0
+118	
+
+Mohammad Shami
+SRH
+10	9	4	3	6*	10.00	10	100.00	0	0	1	0
+119	
+
+Dushmantha Chameera
+DC
+10	6	3	3	8*	-	14	71.42	0	0	0	0
+120	
+
+Maheesh Theekshana
+RR
+10	11	4	2	5	5.00	27	37.03	0	0	0	0
+121	
+
+Kagiso Rabada
+GT
+9	4	2	1	7*	9.00	8	112.50	0	0	0	1
+122	
+
+Shahbaz Ahmed
+LSG
+9	3	1	0	9	9.00	8	112.50	0	0	1	0
+123	
+
+Wiaan Mulder
+SRH
+9	1	1	0	9	9.00	11	81.81	0	0	1	0
+124	
+
+Wanindu Hasaranga
+RR
+9	11	5	0	4	1.80	15	60.00	0	0	0	0
+125	
+
+Kwena Maphaka
+RR
+8	2	1	1	8*	-	2	400.00	0	0	2	0
+126	
+
+Raj Angad Bawa
+MI
+8	3	1	1	8*	-	4	200.00	0	0	0	0
+127	
+
+Tushar Deshpande
+RR
+7	10	4	3	3	7.00	8	87.50	0	0	0	0
+128	
+
+Suryansh Shedge
+PBKS
+7	5	3	0	4	2.33	11	63.63	0	0	0	0
+129	
+
+Noor Ahmad
+CSK
+7	14	6	2	2*	1.75	17	41.17	0	0	0	0
+130	
+
+Akash Deep
+LSG
+6	6	2	1	6*	6.00	2	300.00	0	0	0	1
+131	
+
+Sandeep Sharma
+RR
+6	10	1	1	6*	-	5	120.00	0	0	0	0
+132	
+
+Mitchell Starc
+DC
+6	11	6	4	2*	3.00	10	60.00	0	0	0	0
+133	
+
+Robin Minz
+MI
+6	2	2	0	3	3.00	15	40.00	0	0	0	0
+134	
+
+Rovman Powell
+KKR
+5	2	1	0	5	5.00	5	100.00	0	0	1	0
+135	
+
+Sai Kishore
+GT
+5	15	3	0	3	1.67	10	50.00	0	0	0	0
+136	
+
+Prince Yadav
+LSG
+5	6	2	2	4*	-	10	50.00	0	0	0	0
+137	
+
+Moeen Ali
+KKR
+5	6	2	0	5	2.50	14	35.71	0	0	0	0
+138	
+
+Lockie Ferguson
+PBKS
+4	4	1	1	4*	-	1	400.00	0	0	1	0
+139	
+
+Yash Dayal
+RCB
+4	15	3	1	3	2.00	8	50.00	0	0	0	0
+140	
+
+Akash Madhwal
+RR
+4	4	1	1	4*	-	9	44.44	0	0	0	0
+141	
+
+Madhav Tiwari
+DC
+3	1	1	0	3	3.00	4	75.00	0	0	0	0
+142	
+
+Mohammed Siraj
+GT
+3	15	1	1	3*	-	4	75.00	0	0	0	0
+143	
+
+Kumar Kartikeya Singh
+RR
+3	4	2	0	2	1.50	5	60.00	0	0	0	0
+144	
+
+Simarjeet Singh
+SRH
+3	4	3	1	3*	1.50	7	42.85	0	0	0	0
+145	
+
+Fazalhaq Farooqi
+RR
+2	5	1	1	2*	-	2	100.00	0	0	0	0
+146	
+
+Trent Boult
+MI
+2	16	2	1	1*	2.00	3	66.66	0	0	0	0
+147	
+
+Spencer Johnson
+KKR
+2	4	2	2	1*	-	4	50.00	0	0	0	0
+148	
+
+Arshdeep Singh
+PBKS
+2	17	2	1	1*	2.00	6	33.33	0	0	0	0
+149	
+
+Varun Chakaravarthy
+KKR
+1	13	1	1	1*	-	1	100.00	0	0	0	0
+150	
+
+V Satyanarayana Penmetsa
+MI
+1	2	1	1	1*	-	1	100.00	0	0	0	0
+151	
+
+Karn Sharma
+MI
+1	6	1	1	1*	-	1	100.00	0	0	0	0
+152	
+
+Khaleel Ahmed
+CSK
+1	14	2	2	1*	-	2	50.00	0	0	0	0
+153	
+
+Mohit Sharma
+DC
+1	8	2	1	1*	1.00	3	33.33	0	0	0	0
+154	
+
+Donovan Ferreira
+DC
+1	1	1	0	1	1.00	3	33.33	0	0	0	0
+155	
+
+Digvesh Singh
+LSG
+1	13	2	1	1	1.00	3	33.33	0	0	0	0
+156	
+
+Manoj Bhandage
+RCB
+1	1	1	0	1	1.00	4	25.00	0	0	0	0
+
+Prasidh Krishna
+GT
+25	15	15	59.0	488	41/4	19.52	8.27	14.16	1	0
+2	
+
+Noor Ahmad
+CSK
+24	14	14	50.0	408	18/4	17.00	8.16	12.50	2	0
+3	
+
+Josh Hazlewood
+RCB
+22	12	12	44.0	386	33/4	17.54	8.77	12.00	1	0
+4	
+
+Trent Boult
+MI
+22	16	16	57.4	517	26/4	23.50	8.96	15.72	1	0
+5	
+
+Arshdeep Singh
+PBKS
+21	17	16	58.2	518	16/3	24.66	8.88	16.66	0	0
+6	
+
+Sai Kishore
+GT
+19	15	15	42.3	393	30/3	20.68	9.24	13.42	0	0
+7	
+
+Jasprit Bumrah
+MI
+18	12	12	47.2	316	22/4	17.55	6.67	15.77	1	0
+8	
+
+Varun Chakaravarthy
+KKR
+17	13	13	50.0	383	22/3	22.52	7.66	17.64	0	0
+9	
+
+Krunal Pandya
+RCB
+17	15	15	46.0	379	45/4	22.29	8.23	16.23	1	0
+10	
+
+Bhuvneshwar Kumar
+RCB
+17	14	14	52.0	483	33/3	28.41	9.28	18.35	0	0
+11	
+
+Vaibhav Arora
+KKR
+17	12	12	42.3	430	29/3	25.29	10.11	15.00	0	0
+12	
+
+Pat Cummins
+SRH
+16	14	14	49.4	450	19/3	28.12	9.06	18.62	0	0
+13	
+
+Marco Jansen
+PBKS
+16	14	14	47.1	434	17/3	27.12	9.20	17.68	0	0
+14	
+
+Mohammed Siraj
+GT
+16	15	15	57.0	527	17/4	32.93	9.24	21.37	1	0
+15	
+
+Yuzvendra Chahal
+PBKS
+16	14	13	45.0	430	28/4	26.87	9.55	16.87	2	0
+16	
+
+Harshal Patel
+SRH
+16	13	13	43.5	430	28/4	26.87	9.80	16.43	2	0
+17	
+
+Kuldeep Yadav
+DC
+15	14	13	51.0	361	22/3	24.06	7.07	20.40	0	0
+18	
+
+Khaleel Ahmed
+CSK
+15	14	14	46.4	447	29/3	29.80	9.57	18.66	0	0
+19	
+
+Harshit Rana
+KKR
+15	13	13	44.0	448	25/3	29.86	10.18	17.60	0	0
+20	
+
+Digvesh Singh
+LSG
+14	13	13	52.0	429	30/2	30.64	8.25	22.28	0	0
+21	
+
+Hardik Pandya
+MI
+14	15	14	35.0	342	36/5	24.42	9.77	15.00	0	1
+22	
+
+Mitchell Starc
+DC
+14	11	10	36.0	366	35/5	26.14	10.16	15.42	0	1
+23	
+
+Eshan Malinga
+SRH
+13	7	7	26.4	238	31/3	18.30	8.92	12.30	0	0
+24	
+
+Yash Dayal
+RCB
+13	15	15	49.0	470	18/2	36.15	9.59	22.61	0	0
+25	
+
+Matheesha Pathirana
+CSK
+13	12	12	41.5	424	36/3	32.61	10.13	19.30	0	0
+26	
+
+Avesh Khan
+LSG
+13	13	13	47.2	487	37/3	37.46	10.28	21.84	0	0
+27	
+
+Shardul Thakur
+LSG
+13	10	10	34.0	375	34/4	28.84	11.02	15.69	1	0
+28	
+
+Sunil Narine
+KKR
+12	12	12	45.0	351	13/3	29.25	7.80	22.50	0	0
+29	
+
+Mukesh Kumar
+DC
+12	12	12	39.3	408	33/4	34.00	10.32	19.75	1	0
+30	
+
+Jaydev Unadkat
+SRH
+11	7	7	23.5	175	24/3	15.90	7.34	13.00	0	0
+31	
+
+Wanindu Hasaranga
+RR
+11	11	11	41.0	371	35/4	33.72	9.04	22.36	1	0
+32	
+
+Vipraj Nigam
+DC
+11	14	13	39.0	356	18/2	32.36	9.12	21.27	0	0
+33	
+
+Deepak Chahar
+MI
+11	14	14	41.0	376	12/2	34.18	9.17	22.36	0	0
+34	
+
+Jofra Archer
+RR
+11	12	12	45.3	431	25/3	39.18	9.47	24.81	0	0
+35	
+
+Maheesh Theekshana
+RR
+11	11	11	42.0	410	26/2	37.27	9.76	22.90	0	0
+36	
+
+Ashwani Kumar
+MI
+11	7	7	20.3	232	24/4	21.09	11.31	11.18	1	0
+37	
+
+Mitchell Santner
+MI
+10	13	13	39.3	313	11/3	31.30	7.92	23.70	0	0
+38	
+
+Ravindra Jadeja
+CSK
+10	14	14	37.5	324	17/2	32.40	8.56	22.70	0	0
+39	
+
+Harpreet Brar
+PBKS
+10	8	7	22.0	190	22/3	19.00	8.63	13.20	0	0
+40	
+
+Rashid Khan
+GT
+9	15	15	55.0	514	25/2	57.11	9.34	36.66	0	0
+41	
+
+Sandeep Sharma
+RR
+9	10	10	36.3	361	21/2	40.11	9.89	24.33	0	0
+42	
+
+Tushar Deshpande
+RR
+9	10	10	32.0	340	44/3	37.77	10.62	21.33	0	0
+43	
+
+Ravi Bishnoi
+LSG
+9	11	11	37.0	401	18/2	44.55	10.83	24.66	0	0
+44	
+
+Anshul Kamboj
+CSK
+8	8	8	21.3	172	13/3	21.50	8.00	16.12	0	0
+45	
+
+Suyash Sharma
+RCB
+8	14	14	50.0	442	17/3	55.25	8.84	37.50	0	0
+46	
+
+Azmatullah Omarzai
+PBKS
+8	9	8	27.0	279	33/2	34.87	10.33	20.25	0	0
+47	
+
+Andre Russell
+KKR
+8	13	9	18.1	217	21/2	27.12	11.94	13.62	0	0
+48	
+
+Karn Sharma
+MI
+7	6	5	15.0	128	23/3	18.28	8.53	12.85	0	0
+49	
+
+Ravichandran Ashwin
+CSK
+7	9	9	31.0	283	41/2	40.42	9.12	26.57	0	0
+50	
+
+Moeen Ali
+KKR
+6	6	5	16.0	136	23/2	22.66	8.50	16.00	0	0
+51	
+
+Will Jacks
+MI
+6	13	8	14.0	120	14/2	20.00	8.57	14.00	0	0
+52	
+
+Vignesh Puthur
+MI
+6	5	5	12.0	109	32/3	18.16	9.08	12.00	0	0
+53	
+
+Zeeshan Ansari
+SRH
+6	10	10	33.5	333	42/3	55.50	9.84	33.83	0	0
+54	
+
+Mohd Arshad Khan
+GT
+6	9	9	21.0	217	7/1	36.16	10.33	21.00	0	0
+55	
+
+Romario Shepherd
+RCB
+6	8	7	14.0	151	14/2	25.16	10.78	14.00	0	0
+56	
+
+Mohammad Shami
+SRH
+6	9	9	30.0	337	28/2	56.16	11.23	30.00	0	0
+57	
+
+William O Rourke
+LSG
+6	3	3	10.2	132	27/3	22.00	12.77	10.33	0	0
+58	
+
+Axar Patel
+DC
+5	12	11	34.0	288	19/2	57.60	8.47	40.80	0	0
+59	
+
+Lockie Ferguson
+PBKS
+5	4	4	11.2	104	37/2	20.80	9.17	13.60	0	0
+60	
+
+Kyle Jamieson
+PBKS
+5	4	4	15.0	147	48/3	29.40	9.80	18.00	0	0
+61	
+
+Harsh Dubey
+SRH
+5	3	3	10.0	98	34/3	19.60	9.80	12.00	0	0
+62	
+
+Mustafizur Rahman
+DC
+4	3	3	11.0	87	33/3	21.75	7.90	16.50	0	0
+63	
+
+Glenn Maxwell
+PBKS
+4	7	6	13.0	110	5/1	27.50	8.46	19.50	0	0
+64	
+
+Akash Singh
+LSG
+4	3	3	11.1	99	30/2	24.75	8.86	16.75	0	0
+65	
+
+Aiden Markram
+LSG
+4	13	5	11.0	102	30/2	25.50	9.27	16.50	0	0
+66	
+
+Lungisani Ngidi
+RCB
+4	2	2	8.0	81	30/3	20.25	10.12	12.00	0	0
+67	
+
+Vyshak Vijaykumar
+PBKS
+4	5	5	17.0	181	44/2	45.25	10.64	25.50	0	0
+68	
+
+Akash Madhwal
+RR
+4	4	4	15.0	166	29/3	41.50	11.06	22.50	0	0
+69	
+
+Ishant Sharma
+GT
+4	7	7	18.2	205	18/1	51.25	11.18	27.50	0	0
+70	
+
+Dushmantha Chameera
+DC
+4	6	5	15.0	171	24/1	42.75	11.40	22.50	0	0
+71	
+
+Yudhvir Singh Charak
+RR
+4	4	4	11.0	131	47/3	32.75	11.90	16.50	0	0
+72	
+
+Riyan Parag
+RR
+3	14	9	20.0	170	12/1	56.66	8.50	40.00	0	0
+73	
+
+Prince Yadav
+LSG
+3	6	6	22.5	225	29/1	75.00	9.85	45.66	0	0
+74	
+
+Akash Deep
+LSG
+3	6	6	19.0	229	55/2	76.33	12.05	38.00	0	0
+75	
+
+Ayush Badoni
+LSG
+2	14	2	1.4	13	4/2	6.50	7.80	5.00	0	0
+76	
+
+Liam Livingstone
+RCB
+2	10	5	9.0	76	28/2	38.00	8.44	27.00	0	0
+77	
+
+Kamindu Mendis
+SRH
+2	5	4	7.0	60	4/1	30.00	8.57	21.00	0	0
+78	
+
+Nitish Kumar Reddy
+SRH
+2	13	3	5.0	47	13/1	23.50	9.40	15.00	0	0
+79	
+
+M Siddharth
+LSG
+2	2	2	7.0	67	39/2	33.50	9.57	21.00	0	0
+80	
+
+Xavier Bartlett
+PBKS
+2	4	4	10.0	96	26/1	48.00	9.60	30.00	0	0
+81	
+
+Kumar Kartikeya Singh
+RR
+2	4	4	8.0	78	21/1	39.00	9.75	24.00	0	0
+82	
+
+Washington Sundar
+GT
+2	6	5	10.5	111	28/1	55.50	10.24	32.50	0	0
+83	
+
+Mohit Sharma
+DC
+2	8	8	25.0	257	10/1	128.50	10.28	75.00	0	0
+84	
+
+Gerald Coetzee
+GT
+2	4	4	12.0	131	10/1	65.50	10.91	36.00	0	0
+85	
+
+Kagiso Rabada
+GT
+2	4	4	14.0	162	41/1	81.00	11.57	42.00	0	0
+86	
+
+Adam Zampa
+SRH
+2	2	2	8.0	94	46/1	47.00	11.75	24.00	0	0
+87	
+
+Mayank Yadav
+LSG
+2	2	2	8.0	100	40/2	50.00	12.50	24.00	0	0
+88	
+
+Simarjeet Singh
+SRH
+2	4	4	10.0	141	46/2	70.50	14.10	30.00	0	0
+89	
+
+Nuwan Thushara
+RCB
+1	1	1	4.0	26	26/1	26.00	6.50	24.00	0	0
+90	
+
+Anukul Roy
+KKR
+1	1	1	4.0	27	27/1	27.00	6.75	24.00	0	0
+91	
+
+Corbin Bosch
+MI
+1	2	2	7.0	55	26/1	55.00	7.85	42.00	0	0
+92	
+
+Nathan Ellis
+CSK
+1	1	1	4.0	38	38/1	38.00	9.50	24.00	0	0
+93	
+
+Kulwant Khejroliya
+GT
+1	1	1	3.0	29	29/1	29.00	9.66	18.00	0	0
+94	
+
+Pravin Dubey
+PBKS
+1	1	1	2.0	20	20/1	20.00	10.00	12.00	0	0
+95	
+
+Kwena Maphaka
+RR
+1	2	2	5.0	54	32/1	54.00	10.80	30.00	0	0
+96	
+
+Sam Curran
+CSK
+1	5	5	12.0	133	34/1	133.00	11.08	72.00	0	0
+97	
+
+Richard Gleeson
+MI
+1	1	1	3.3	39	39/1	39.00	11.14	21.00	0	0
+98	
+
+Rasikh Dar
+RCB
+1	2	2	6.0	70	35/1	70.00	11.66	36.00	0	0
+99	
+
+Spencer Johnson
+KKR
+1	4	4	11.2	133	42/1	133.00	11.73	68.00	0	0
+100	
+
+Mukesh Choudhary
+CSK
+1	2	2	6.0	71	21/1	71.00	11.83	36.00	0	0
+101	
+
+Anrich Nortje
+KKR
+1	2	2	7.0	83	23/1	83.00	11.85	42.00	0	0
+102	
+
+Shahbaz Ahmed
+LSG
+1	3	3	8.3	102	41/1	102.00	12.00	51.00	0	0
+103	
+
+Yash Thakur
+PBKS
+1	2	2	6.3	79	39/1	79.00	12.15	39.00	0	0
+104	
+
+Marcus Stoinis
+PBKS
+1	13	9	14.1	175	14/1	175.00	12.35	85.00	0	0
+105	
+
+Shahrukh Khan
+GT
+1	15	1	1.0	13	13/1	13.00	13.00	6.00	0	0
+106	
+
+V Satyanarayana Penmetsa
+MI
+1	2	2	4.0	53	40/1	53.00	13.25	24.00	0	0
+107	
+
+Musheer Khan
+PBKS
+1	1	1	2.0	27	27/1	27.00	13.50	12.00	0	0
+108	
+
+Mujeeb-ur-Rahman
+MI
+1	1	1	2.0	28	28/1	28.00	14.00	12.00	0	0

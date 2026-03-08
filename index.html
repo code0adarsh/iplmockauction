@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IPL Mega Auction | Real-Time Bidding Simulator</title>
+  <meta name="title" content="IPL Mega Auction | Real-Time Bidding Simulator">
+  <meta name="description"
+    content="A premium, interactive web application to host and participate in real-time IPL mock auctions with your friends. Features live syncing, team budgets, and player cards.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="IPL Mega Auction | Real-Time Bidding Simulator">
+  <meta property="og:description"
+    content="Join a room to bid on your favorite cricket players synchronously. Powered by Supabase.">
+  <meta name="theme-color" content="#161b22">
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    /* ── Landing Hero ── */
+    .hero {
+      text-align: center;
+      padding: 70px 20px 50px;
+      background: radial-gradient(ellipse at 50% 0%, #1e2350 0%, var(--bg) 70%);
+    }
+
+    .hero-tag {
+      display: inline-block;
+      background: var(--surface2);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 4px 14px;
+      font-size: 12px;
+      color: var(--muted);
+      margin-bottom: 20px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    .hero h1 {
+      font-size: clamp(32px, 6vw, 56px);
+      font-weight: 800;
+      line-height: 1.1;
+      margin-bottom: 16px;
+      letter-spacing: -1px;
+    }
+
+    .hero h1 span {
+      color: var(--accent);
+    }
+
+    .hero p {
+      color: var(--muted);
+      font-size: 16px;
+      max-width: 500px;
+      margin: 0 auto 32px;
+    }
+
+    .hero-btns {
+      display: flex;
+      gap: 12px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    /* ── How it works ── */
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 16px;
+      margin-top: 16px;
+    }
+
+    .step-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      text-align: center;
+    }
+
+    .step-icon {
+      font-size: 32px;
+      margin-bottom: 12px;
+    }
+
+    .step-card h3 {
+      font-size: 15px;
+      margin-bottom: 6px;
+    }
+
+    .step-card p {
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    /* ── Setup Wizard ── */
+    #setup-section {
+      padding: 0 0 60px;
+    }
+
+    .wizard-step {
+      display: none;
+    }
+
+    .wizard-step.active {
+      display: block;
+    }
+
+    .team-select-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    .team-chip {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 12px;
+      border-radius: 8px;
+      border: 2px solid var(--border);
+      cursor: pointer;
+      background: var(--surface);
+      transition: border-color .15s;
+      user-select: none;
+    }
+
+    .team-chip.selected {
+      border-color: var(--accent);
+      background: #2a2600;
+    }
+
+    .team-chip input[type=checkbox] {
+      accent-color: var(--accent);
+      width: 16px;
+      height: 16px;
+    }
+
+    .team-chip .chip-info {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .team-chip .chip-name {
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .team-chip .chip-short {
+      font-size: 11px;
+      color: var(--muted);
+    }
+
+    .form-row {
+      margin-bottom: 16px;
+    }
+
+    .inline-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    .player-order-tabs {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 8px;
+      flex-wrap: wrap;
+    }
+
+    .order-tab {
+      padding: 7px 16px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface2);
+      color: var(--muted);
+      cursor: pointer;
+      font-size: 13px;
+      font-weight: 500;
+    }
+
+    .order-tab.active {
+      background: var(--accent);
+      color: #000;
+      border-color: var(--accent);
+    }
+
+    .wizard-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 28px;
+    }
+
+    .step-indicator {
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    /* Summary table */
+    .summary-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+    }
+
+    .summary-table th {
+      text-align: left;
+      padding: 8px 10px;
+      color: var(--muted);
+      font-weight: 600;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .summary-table td {
+      padding: 8px 10px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .summary-table tr:last-child td {
+      border-bottom: none;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="navbar-brand">🏏 Mock<span>IPL</span> Auction</div>
+    <div style="font-size:13px;color:var(--muted);">Your Auction. Your Rules.</div>
+  </nav>
+
+  <!-- ════ Hero ════ -->
+  <section class="hero" id="hero">
+    <div class="hero-tag">🏆 IPL Auction Simulator</div>
+    <h1>Run Your Own<br /><span>IPL Auction</span></h1>
+    <p>Pick teams, set budgets, bid on 50 real IPL stars, and see who builds the best squad.</p>
+    <div class="hero-btns">
+      <button class="btn btn-primary btn-lg" onclick="startSetup()">🚀 Host Auction</button>
+      <button class="btn btn-ghost btn-lg" onclick="showJoin()">🤝 Join Room</button>
+    </div>
+
+    <div id="join-card" class="card hidden" style="max-width:320px;margin:20px auto 0;text-align:left;">
+      <h3 style="margin-bottom:8px;">Join an Auction</h3>
+      <input type="text" id="inp-room" placeholder="Enter 6-letter Code"
+        style="margin-bottom:12px;text-transform:uppercase;" maxlength="6" />
+      <button class="btn btn-blue w-full" onclick="joinRoom()">Join Room</button>
+      <p id="join-err" style="color:var(--danger);font-size:12px;margin-top:8px;display:none;"></p>
+    </div>
+
+    <!-- How it works -->
+    <div class="page-wrap" style="padding-top:48px;">
+      <p class="section-title">How it works</p>
+      <div class="steps-grid">
+        <div class="step-card">
+          <div class="step-icon">🏟️</div>
+          <h3>1. Pick Teams</h3>
+          <p>Select 2–10 IPL franchises and assign owners.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-icon">💰</div>
+          <h3>2. Set Budget</h3>
+          <p>Give each team a purse and set squad size limits.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-icon">🔨</div>
+          <h3>3. Live Bid</h3>
+          <p>Auctioneer brings players to the podium. Teams bid!</p>
+        </div>
+        <div class="step-card">
+          <div class="step-icon">📊</div>
+          <h3>4. View Results</h3>
+          <p>See final squads, spending charts, and auction stats.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════ Setup Wizard ════ -->
+  <section id="setup-section" class="hidden">
+    <div class="page-wrap">
+      <div class="card">
+
+        <!-- Step 1: Choose Teams -->
+        <div class="wizard-step active" id="step-1">
+          <h2 style="font-size:20px;margin-bottom:4px;">Step 1 — Select Franchises</h2>
+          <p style="color:var(--muted);font-size:14px;margin-bottom:16px;">Choose 2 to 10 teams that will participate.
+          </p>
+          <div class="team-select-grid" id="team-grid"></div>
+          <p id="team-error" style="color:var(--danger);font-size:13px;margin-top:8px;display:none;">Select at least 2
+            teams.</p>
+          <div class="wizard-footer">
+            <button class="btn btn-ghost" onclick="backToHero()">← Back</button>
+            <div class="step-indicator">Step 1 / 3</div>
+            <button class="btn btn-primary" onclick="goStep(2)">Next →</button>
+          </div>
+        </div>
+
+        <!-- Step 2: Settings -->
+        <div class="wizard-step" id="step-2">
+          <h2 style="font-size:20px;margin-bottom:4px;">Step 2 — Auction Settings</h2>
+          <p style="color:var(--muted);font-size:14px;margin-bottom:20px;">Configure purse, squad size, and player
+            order.</p>
+
+          <div class="inline-2">
+            <div class="form-row">
+              <label>Purse per team (₹ Lakhs)</label>
+              <input type="number" id="inp-purse" value="10000" min="500" max="30000" step="100" />
+              <small style="color:var(--muted);font-size:11px;">e.g. 10000 = ₹100 Cr</small>
+            </div>
+            <div class="form-row">
+              <label>Max squad size</label>
+              <input type="number" id="inp-squad" value="11" min="5" max="25" />
+            </div>
+          </div>
+
+          <div class="inline-2">
+            <div class="form-row">
+              <label>Bid increment (₹ Lakhs)</label>
+              <input type="number" id="inp-increment" value="25" min="5" max="500" step="5" />
+            </div>
+            <div class="form-row">
+              <label>Overseas player cap</label>
+              <input type="number" id="inp-overseas" value="4" min="1" max="8" />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <label>Player auction order</label>
+            <div class="player-order-tabs">
+              <div class="order-tab active" data-order="random" onclick="selectOrder(this)">🎲 Random</div>
+              <div class="order-tab" data-order="category" onclick="selectOrder(this)">📋 By Category</div>
+              <div class="order-tab" data-order="base-desc" onclick="selectOrder(this)">💰 Base Price ↓</div>
+            </div>
+          </div>
+
+          <div class="wizard-footer">
+            <button class="btn btn-ghost" onclick="goStep(1)">← Back</button>
+            <div class="step-indicator">Step 2 / 3</div>
+            <button class="btn btn-primary" onclick="goStep(3)">Next →</button>
+          </div>
+        </div>
+
+        <!-- Step 3: Summary & Launch -->
+        <div class="wizard-step" id="step-3">
+          <h2 style="font-size:20px;margin-bottom:4px;">Step 3 — Confirm & Launch</h2>
+          <p style="color:var(--muted);font-size:14px;margin-bottom:20px;">Review your settings before starting.</p>
+          <div id="summary-content"></div>
+          <div class="wizard-footer">
+            <button class="btn btn-ghost" onclick="goStep(2)">← Back</button>
+            <div class="step-indicator">Step 3 / 3</div>
+            <button class="btn btn-success btn-lg" onclick="launchAuction()">🏏 Launch Auction!</button>
+          </div>
+        </div>
+
+      </div><!-- /.card -->
+    </div>
+  </section>
+
+  <!-- Toast -->
+  <div id="toast" class="hide"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/players.js"></script>
+  <script src="js/teams.js"></script>
+  <script src="js/store.js"></script>
+  <script>
+    let selectedTeams = [];
+    let selectedOrder = "random";
+
+    // ── Render team grid
+    function renderTeamGrid() {
+      const grid = document.getElementById("team-grid");
+      grid.innerHTML = IPL_TEAMS.map(t => `
+      <label class="team-chip" id="chip-${t.id}">
+        <input type="checkbox" value="${t.id}" onchange="toggleTeam('${t.id}', this)"/>
+        <span style="font-size:22px;">${t.emoji}</span>
+        <div class="chip-info">
+          <span class="chip-name">${t.short}</span>
+          <span class="chip-short">${t.name.length > 22 ? t.name.slice(0, 22) + '…' : t.name}</span>
+        </div>
+      </label>`).join("");
+    }
+
+    function toggleTeam(id, cb) {
+      const chip = document.getElementById("chip-" + id);
+      if (cb.checked) {
+        if (selectedTeams.length >= 10) { cb.checked = false; return; }
+        selectedTeams.push(id);
+        chip.classList.add("selected");
+      } else {
+        selectedTeams = selectedTeams.filter(x => x !== id);
+        chip.classList.remove("selected");
+      }
+    }
+
+    function selectOrder(el) {
+      document.querySelectorAll(".order-tab").forEach(t => t.classList.remove("active"));
+      el.classList.add("active");
+      selectedOrder = el.dataset.order;
+    }
+
+    function goStep(n) {
+      // validate step 1
+      if (n === 2 && selectedTeams.length < 2) {
+        document.getElementById("team-error").style.display = "block";
+        return;
+      }
+      document.getElementById("team-error").style.display = "none";
+
+      if (n === 3) buildSummary();
+
+      document.querySelectorAll(".wizard-step").forEach(s => s.classList.remove("active"));
+      document.getElementById("step-" + n).classList.add("active");
+    }
+
+    function buildSummary() {
+      const purse = +document.getElementById("inp-purse").value;
+      const squad = +document.getElementById("inp-squad").value;
+      const inc = +document.getElementById("inp-increment").value;
+      const overseas = +document.getElementById("inp-overseas").value;
+
+      const teams = IPL_TEAMS.filter(t => selectedTeams.includes(t.id));
+      const wrap = document.getElementById("summary-content");
+
+      wrap.innerHTML = `
+      <p class="section-title">Teams (${teams.length})</p>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px;">
+        ${teams.map(t => `<span class="badge" style="background:${t.color};color:${t.textColor};">${t.short}</span>`).join("")}
+      </div>
+      <p class="section-title">Settings</p>
+      <table class="summary-table">
+        <tr><td>Purse per team</td><td><strong>₹${(purse / 100).toFixed(0)} Cr (${purse} L)</strong></td></tr>
+        <tr><td>Max squad size</td><td><strong>${squad} players</strong></td></tr>
+        <tr><td>Bid increment</td><td><strong>₹${inc} L</strong></td></tr>
+        <tr><td>Overseas cap</td><td><strong>${overseas} players</strong></td></tr>
+        <tr><td>Player order</td><td><strong>${selectedOrder}</strong></td></tr>
+        <tr><td>Players in pool</td><td><strong>${PLAYERS.length}</strong></td></tr>
+      </table>`;
+    }
+
+    function getOrderedPlayers() {
+      let list = [...PLAYERS];
+      const roleOrder = { BAT: 0, WK: 1, AR: 2, BWL: 3 };
+      if (selectedOrder === "random") {
+        for (let i = list.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [list[i], list[j]] = [list[j], list[i]];
+        }
+      } else if (selectedOrder === "category") {
+        list.sort((a, b) => roleOrder[a.role] - roleOrder[b.role]);
+      } else if (selectedOrder === "base-desc") {
+        list.sort((a, b) => b.base - a.base);
+      }
+      return list;
+    }
+
+    async function launchAuction() {
+      const purse = +document.getElementById("inp-purse").value;
+      const maxSquad = +document.getElementById("inp-squad").value;
+      const increment = +document.getElementById("inp-increment").value;
+      const overseas = +document.getElementById("inp-overseas").value;
+
+      const teams = IPL_TEAMS.filter(t => selectedTeams.includes(t.id));
+      const ordered = getOrderedPlayers();
+
+      const btn = document.querySelector("#step-3 .btn-success");
+      const oldText = btn.innerHTML;
+      btn.innerHTML = "Creating Room...";
+      btn.disabled = true;
+
+      try {
+        const roomCode = await Store.createSession({ teams, purse, maxSquad, playerOrder: ordered, increment, overseas });
+        window.location.href = "auction.html?room=" + roomCode;
+      } catch (err) {
+        alert("Error creating room: " + err.message);
+        btn.innerHTML = oldText;
+        btn.disabled = false;
+      }
+    }
+
+    function showJoin() {
+      document.getElementById("join-card").classList.remove("hidden");
+    }
+
+    async function joinRoom() {
+      const code = document.getElementById("inp-room").value.trim().toUpperCase();
+      const err = document.getElementById("join-err");
+
+      if (code.length !== 6) {
+        err.textContent = "Please enter a valid 6-letter room code.";
+        err.style.display = "block";
+        return;
+      }
+
+      err.style.display = "none";
+      const btn = document.querySelector("#join-card .btn-blue");
+      const oldText = btn.innerHTML;
+      btn.innerHTML = "Joining...";
+      btn.disabled = true;
+
+      try {
+        const exists = await Store.checkRoomExists(code);
+        if (exists) {
+          window.location.href = "auction.html?room=" + code;
+        } else {
+          throw new Error("Room not found");
+        }
+      } catch (e) {
+        err.textContent = "Room not found or auction ended.";
+        err.style.display = "block";
+        btn.innerHTML = oldText;
+        btn.disabled = false;
+      }
+    }
+
+    function startSetup() {
+      document.getElementById("hero").classList.add("hidden");
+      document.getElementById("setup-section").classList.remove("hidden");
+      renderTeamGrid();
+    }
+
+    function backToHero() {
+      document.getElementById("setup-section").classList.add("hidden");
+      document.getElementById("hero").classList.remove("hidden");
+    }
+
+    // If returning to a local session, ignore for now since it's multiplayer
+    /*
+    window.addEventListener("DOMContentLoaded", () => {
+      const s = Store.load();
+      if (s && s.phase === "auction") {
+        const cont = confirm("🏏 An auction is in progress! Continue where you left off?");
+        if (cont) window.location.href = "auction.html";
+        else Store.clear();
+      }
+    });
+    */
+  </script>
+</body>
+
+</html>

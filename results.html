@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Results — Mock IPL Auction</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <style>
+        .results-header {
+            text-align: center;
+            padding: 40px 20px 28px;
+            background: radial-gradient(ellipse at 50% 0%, #1e2350 0%, var(--bg) 70%);
+        }
+
+        .results-header h1 {
+            font-size: 32px;
+            font-weight: 800;
+            margin-bottom: 6px;
+        }
+
+        .results-header h1 span {
+            color: var(--accent);
+        }
+
+        .results-header p {
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        /* Stat cards row */
+        .stat-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+            gap: 12px;
+            margin-bottom: 28px;
+        }
+
+        .stat-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 16px;
+            text-align: center;
+        }
+
+        .stat-card .sc-val {
+            font-size: 24px;
+            font-weight: 800;
+            color: var(--accent);
+        }
+
+        .stat-card .sc-lab {
+            font-size: 12px;
+            color: var(--muted);
+            margin-top: 4px;
+        }
+
+        /* Team result cards */
+        .team-results-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 16px;
+            margin-bottom: 32px;
+        }
+
+        .team-result-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            overflow: hidden;
+        }
+
+        .trc-header {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 12px 16px;
+            font-weight: 700;
+            font-size: 15px;
+        }
+
+        .trc-body {
+            padding: 0 12px 12px;
+        }
+
+        .squad-list {
+            list-style: none;
+        }
+
+        .squad-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 7px 6px;
+            border-bottom: 1px solid var(--border);
+            font-size: 13px;
+        }
+
+        .squad-item:last-child {
+            border-bottom: none;
+        }
+
+        .squad-item .si-name {
+            flex: 1;
+        }
+
+        .squad-item .si-price {
+            color: var(--accent);
+            font-weight: 600;
+            font-size: 12px;
+        }
+
+        /* Budget bar */
+        .budget-row {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 6px;
+            font-size: 13px;
+        }
+
+        .budget-bar-wrap {
+            flex: 1;
+            background: var(--border);
+            border-radius: 10px;
+            height: 8px;
+        }
+
+        .budget-bar-fill {
+            height: 100%;
+            border-radius: 10px;
+        }
+
+        /* Unsold table */
+        .unsold-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 13px;
+        }
+
+        .unsold-table th {
+            text-align: left;
+            padding: 8px 10px;
+            color: var(--muted);
+            font-weight: 600;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .unsold-table td {
+            padding: 8px 10px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .unsold-table tr:last-child td {
+            border-bottom: none;
+        }
+
+        /* Awards */
+        .awards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 12px;
+            margin-bottom: 32px;
+        }
+
+        .award-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 16px;
+            text-align: center;
+        }
+
+        .award-card .award-icon {
+            font-size: 30px;
+            margin-bottom: 8px;
+        }
+
+        .award-card .award-label {
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--muted);
+            margin-bottom: 4px;
+        }
+
+        .award-card .award-val {
+            font-size: 15px;
+            font-weight: 700;
+            color: var(--accent);
+        }
+
+        .award-card .award-sub {
+            font-size: 12px;
+            color: var(--muted);
+            margin-top: 2px;
+        }
+
+        @media (max-width: 600px) {
+            .team-results-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="navbar-brand">🏏 Mock<span>IPL</span> Auction</div>
+        <button class="btn btn-ghost" style="font-size:13px;" onclick="newAuction()">🔄 New Auction</button>
+    </nav>
+
+    <div class="results-header">
+        <div style="font-size:40px;margin-bottom:8px;">🏆</div>
+        <h1>Auction <span>Results</span></h1>
+        <p id="auction-sub">Here's how the auction played out.</p>
+    </div>
+
+    <div class="page-wrap">
+
+        <!-- Summary stats -->
+        <p class="section-title">Auction Summary</p>
+        <div class="stat-cards" id="stat-cards"></div>
+
+        <!-- Awards -->
+        <p class="section-title">Awards</p>
+        <div class="awards-grid" id="awards"></div>
+
+        <!-- Budget utilisation -->
+        <p class="section-title">Budget Utilisation</p>
+        <div class="card" style="margin-bottom:28px;" id="budget-chart"></div>
+
+        <!-- Team squads -->
+        <p class="section-title">Team Squads</p>
+        <div class="team-results-grid" id="team-results"></div>
+
+        <!-- Unsold players -->
+        <p class="section-title">Unsold Players</p>
+        <div class="card" id="unsold-section"></div>
+
+        <div style="text-align:center;padding:32px 0 16px;">
+            <button class="btn btn-primary btn-lg" onclick="newAuction()">🔄 Run Another Auction</button>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="js/players.js"></script>
+    <script src="js/teams.js"></script>
+    <script src="js/store.js"></script>
+    <script>
+        const roleLabel = { BAT: "Batter", BWL: "Bowler", AR: "All-Rounder", WK: "Wicketkeeper" };
+        const roleEmoji = { BAT: "🏏", BWL: "💨", AR: "🌀", WK: "🧤" };
+
+        window.addEventListener("DOMContentLoaded", async () => {
+            const RoomCode = new URLSearchParams(window.location.search).get("room");
+            if (!RoomCode) { window.location.href = "index.html"; return; }
+
+            const S = await Store.load(RoomCode);
+            if (!S) { window.location.href = "index.html"; return; }
+
+            const teams = Object.values(S.teamState);
+            const sold = S.playerQueue.filter(p => p.status === "sold");
+            const unsold = S.playerQueue.filter(p => p.status === "unsold");
+            const allSpends = teams.map(ts => S.config.purse - ts.purse);
+            const totalSpent = allSpends.reduce((a, b) => a + b, 0);
+
+            // ── Summary stats
+            document.getElementById("stat-cards").innerHTML = [
+                { val: sold.length, lab: "Players Sold" },
+                { val: unsold.length, lab: "Unsold" },
+                { val: "₹" + ((totalSpent / 100).toFixed(0)) + "Cr", lab: "Total Spent" },
+                { val: teams.length, lab: "Teams" },
+                { val: S.playerQueue.length, lab: "Players in Pool" },
+            ].map(s => `
+    <div class="stat-card">
+      <div class="sc-val">${s.val}</div>
+      <div class="sc-lab">${s.lab}</div>
+    </div>`).join("");
+
+            // ── Awards
+            const mostExp = sold.reduce((a, b) => (b.soldPrice > a.soldPrice ? b : a), sold[0]);
+            const bargain = sold.reduce((a, b) => ((b.soldPrice / b.base) < (a.soldPrice / a.base) ? b : a), sold[0]);
+            const richestTs = teams.reduce((a, b) => (b.purse > a.purse ? b : a));
+            const squadKing = teams.reduce((a, b) => (b.squad.length > a.squad.length ? b : a));
+
+            document.getElementById("awards").innerHTML = [
+                mostExp ? { icon: "💰", label: "Most Expensive", val: mostExp.name, sub: "₹" + (mostExp.soldPrice / 100).toFixed(2) + "Cr" } : null,
+                bargain ? { icon: "🤑", label: "Best Bargain", val: bargain.name, sub: "Base ₹" + (bargain.base / 100).toFixed(0) + "Cr → ₹" + (bargain.soldPrice / 100).toFixed(2) + "Cr" } : null,
+                richestTs ? { icon: "🏦", label: "Most Purse Left", val: richestTs.info.short, sub: "₹" + (richestTs.purse / 100).toFixed(1) + "Cr remaining" } : null,
+                squadKing ? { icon: "👑", label: "Biggest Squad", val: squadKing.info.short, sub: squadKing.squad.length + " players" } : null,
+            ].filter(Boolean).map(a => `
+    <div class="award-card">
+      <div class="award-icon">${a.icon}</div>
+      <div class="award-label">${a.label}</div>
+      <div class="award-val">${a.val}</div>
+      <div class="award-sub">${a.sub}</div>
+    </div>`).join("");
+
+            // ── Budget utilisation chart
+            const budgetHTML = teams.map(ts => {
+                const spent = S.config.purse - ts.purse;
+                const pct = Math.round(spent / S.config.purse * 100);
+                const t = ts.info;
+                return `
+      <div class="budget-row">
+        <span style="width:48px;font-size:12px;font-weight:700;color:${t.color};">${t.short}</span>
+        <div class="budget-bar-wrap">
+          <div class="budget-bar-fill" style="width:${pct}%;background:${t.color};"></div>
+        </div>
+        <span style="font-size:12px;color:var(--muted);width:110px;text-align:right;">
+          ₹${(spent / 100).toFixed(1)}Cr / ₹${(S.config.purse / 100).toFixed(0)}Cr (${pct}%)
+        </span>
+      </div>`;
+            }).join("");
+            document.getElementById("budget-chart").innerHTML = budgetHTML;
+
+            // ── Team squads
+            document.getElementById("team-results").innerHTML = teams.map(ts => {
+                const t = ts.info;
+                const sq = ts.squad;
+                return `
+      <div class="team-result-card">
+        <div class="trc-header" style="background:${t.color}22;border-bottom:1px solid ${t.color}44;">
+          <span style="font-size:22px;">${t.emoji}</span>
+          <div>
+            <div style="color:${t.color};">${t.name}</div>
+            <div style="font-size:11px;color:var(--muted);font-weight:400;">
+              ${sq.length} players · ₹${(ts.purse / 100).toFixed(1)}Cr left
+            </div>
+          </div>
+        </div>
+        <div class="trc-body">
+          <ul class="squad-list">
+            ${sq.map(p => `
+              <li class="squad-item">
+                <span>${roleEmoji[p.role]}</span>
+                <span class="si-name">${p.name}</span>
+                <span class="badge badge-${p.role.toLowerCase()}" style="font-size:9px;">${roleLabel[p.role]}</span>
+                <span class="si-price">₹${(p.soldPrice / 100).toFixed(2)}Cr</span>
+              </li>`).join("")}
+            ${sq.length === 0 ? `<li style="padding:12px 6px;font-size:13px;color:var(--muted);">No players bought.</li>` : ""}
+          </ul>
+        </div>
+      </div>`;
+            }).join("");
+
+            // ── Unsold players
+            const unsoldWrap = document.getElementById("unsold-section");
+            if (unsold.length === 0) {
+                unsoldWrap.innerHTML = `<p style="color:var(--muted);font-size:13px;">All players were sold! 🎉</p>`;
+            } else {
+                unsoldWrap.innerHTML = `
+      <table class="unsold-table">
+        <thead>
+          <tr><th>Player</th><th>Role</th><th>Country</th><th>Base Price</th></tr>
+        </thead>
+        <tbody>
+          ${unsold.map(p => `
+            <tr>
+              <td>${p.name}</td>
+              <td><span class="badge badge-${p.role.toLowerCase()}">${roleLabel[p.role]}</span></td>
+              <td style="color:var(--muted);">${p.country}</td>
+              <td style="color:var(--accent);">₹${(p.base / 100).toFixed(0)} Cr</td>
+            </tr>`).join("")}
+        </tbody>
+      </table>`;
+            }
+        });
+
+        function newAuction() {
+            if (confirm("Start a brand new auction? This will clear the current session.")) {
+                Store.clear();
+                window.location.href = "index.html";
+            }
+        }
+    </script>
+</body>
+
+</html>
